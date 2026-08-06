@@ -1,0 +1,21 @@
+:root {
+    --nav: #fdbb84;
+    --bg: #faeade;
+
+}
+
+body {
+    background-color: var(--bg)
+}
+
+img {
+    display: block;
+    margin: auto;
+    max-width: 70%;
+    height: auto;
+}
+
+.nav {
+    background-color: var(--nav);
+    overflow: hidden;
+}
