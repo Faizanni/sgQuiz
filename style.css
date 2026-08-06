@@ -7,6 +7,10 @@
     --nav-font: var(--theme-font);
 }
 
+main {
+    padding: 20px;
+}
+
 body {
     background-color: var(--bg);
     margin: 0px;
@@ -37,7 +41,7 @@ img {
 }
 
 .nav li{
-    float: left;
+    float: right;
 }
 
 .nav a{
