@@ -1,11 +1,20 @@
 :root {
     --nav: #fdbb84;
     --bg: #faeade;
-
+    --bg-alt: #cdb9af;
+    --theme-font: 'Georgia';
+    --h-font: var(--theme-font);
+    --nav-font: var(--theme-font);
 }
 
 body {
-    background-color: var(--bg)
+    background-color: var(--bg);
+    margin: 0px;
+}
+
+h1 {
+    font-family: var(--h-font);
+    text-align: center;
 }
 
 img {
@@ -17,5 +26,29 @@ img {
 
 .nav {
     background-color: var(--nav);
+    font-family: var(--nav-font);
     overflow: hidden;
+}
+
+.nav ul{
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+.nav li{
+    float: left;
+}
+
+.nav a{
+    color: #000000;
+    text-decoration: none;
+    padding: 14px 15px;
+    display: block;
+    text-align: center;
+}
+
+.nav a:hover {
+    color: #ffffff;
+    background-color: #000000;
 }
