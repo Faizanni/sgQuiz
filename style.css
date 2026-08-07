@@ -1,7 +1,7 @@
 :root {
     --nav: #fdbb84;
     --bg: #faeade;
-    --bg-alt: #cdb9af;
+    --bg-alt: #c68b5c;
     --theme-font: 'Georgia';
     --h-font: var(--theme-font);
     --nav-font: var(--theme-font);
@@ -50,9 +50,10 @@ img {
     padding: 14px 15px;
     display: block;
     text-align: center;
+    font-weight: bold;
 }
 
 .nav a:hover {
     color: #ffffff;
-    background-color: #000000;
+    background-color: var(--bg-alt);
 }
