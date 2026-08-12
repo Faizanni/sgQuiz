@@ -23,16 +23,6 @@ h1 {
     text-align: center;
 }
 
-/* for the quiz images */
-.quiz-img {
-    display: block;
-    margin: auto;
-    max-width: 70%;
-    height: auto;
-    border: 1px solid #333333;
-    /* filter: blur(3px); */
-}
-
 .nav {
     background-color: var(--nav);
     font-family: var(--nav-font);
@@ -64,7 +54,23 @@ h1 {
 }
 
 /* begin button */
-.begin button{
+.begin {
+    position: relative;
+    /* top: 200px; */
+}
+
+/* for the quiz images */
+.begin img {
+    display: block;
+    margin: auto;
+    max-width: 80%;
+    height: auto;
+    border: 2px solid #333333;
+    filter: blur(3px);
+    z-index: 0;
+}
+
+.begin button {
     /* Code for button's dropshadow */
     width: 150px;
     border: 1px solid #333333;
@@ -74,6 +80,7 @@ h1 {
     
     cursor: pointer;
     position: relative;
-    top: 250px;
+    top: 150px;
     font-family: var(--btn-font);
+    z-index: 1;
 }
